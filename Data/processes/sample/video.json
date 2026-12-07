@@ -1,0 +1,14 @@
+{
+    "fileName": "sample.mp4",
+    "fps": 30.0,
+    "total_frames": 1089,
+    "width": 974,
+    "height": 1704,
+    "duration_seconds": 36.3,
+    "video_id": "sample",
+    "status": "indexed",
+    "frame_count": 37,
+    "frames_metadata": "data\\frames\\sample\\frames.json",
+    "audio_path": null,
+    "audio_status": "not_avaliable"
+}
